@@ -1,0 +1,18 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "order_type": "BUY",
+    "quantity": 50.0,
+    "price": 100.0,
+    "reason": "TrendPullbackStrategy: Price pulled back to SMA_20.",
+    "meta": {
+      "target_price": 103.0,
+      "stop_loss_price": 98.0,
+      "entry_indicators": {
+        "sma_20": 102.0
+      },
+      "strategy_name": "TrendPullbackStrategy",
+      "confidence": 0.5
+    }
+  }
+]

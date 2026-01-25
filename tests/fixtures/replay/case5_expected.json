@@ -1,0 +1,18 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "order_type": "BUY",
+    "quantity": 50.0,
+    "price": 100.0,
+    "reason": "TrendReversalStrategy: RSI oversold, potential trend reversal to upside.",
+    "meta": {
+      "target_price": 101.49999999999999,
+      "stop_loss_price": 99.5,
+      "entry_indicators": {
+        "rsi": 25.0
+      },
+      "strategy_name": "TrendReversalStrategy",
+      "confidence": 0.45
+    }
+  }
+]

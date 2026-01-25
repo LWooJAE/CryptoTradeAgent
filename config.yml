@@ -1,0 +1,42 @@
+# General Application Settings
+app:
+  log_path: "log_day_trader.txt"
+  trade_history_file: "trade_history.json"
+  trade_log_file: "trade_log.json"
+  metrics_log_file: "metrics.jsonl"
+  anomaly_log_file: "anomaly_log.jsonl"
+  halt_file: "global_halt_status.json"
+  journal_file: "trading_journal.md"
+  database_url: "sqlite:///workdir_day_trader/trading.db"
+  drawdown_file: "drawdown_state.json"
+
+# Trading Strategy Parameters
+trading:
+  simulated_total_portfolio_value: 50000.0
+  max_position_percentage: 0.15      # Max 15% of portfolio per trade
+  default_trade_value_usdt: 3000.0   # Default trade size in USDT
+  daily_loss_limit_percentage: 0.05  # Max 5% daily loss before stopping new trades
+  max_drawdown_pct: 0.10             # Max 10% drawdown before global halt
+  monitoring_interval_seconds: 60
+  journaling_interval_cycles: 240    # Roughly every 4 hours if interval is 60s
+  supervisor_interval_minutes: 15   # How often the LLM supervisor cycle runs
+  # max_runtime_minutes: 30         # Stop after N minutes; omit/0 for unlimited
+  risk_monitor_interval_minutes: 2  # How often the risk monitor runs
+  max_total_risk_pct: 0.05           # Max 5% of equity at risk across all positions
+  max_directional_bias_pct: 0.15     # Max 15% notional value bias in one direction
+  order_fail_window_minutes: 5       # Window to count failed orders
+  order_fail_max_per_window: 3       # Failures within window that trigger GLOBAL_HALT
+  universe_top_n: 50                 # Top N symbols by 24h quote volume
+  universe_refresh_minutes: 15       # Universe refresh interval
+  universe_quote: "USDT"
+  policy_change_min_hold_time_minutes: 30
+  policy_change_max_changes_per_day: 5
+  policy_change_param_range_limit:
+    max_positions: {min: 0.5, max: 2.0}
+    default_trade_value_usdt: {min: 0.8, max: 1.2}
+    strategy_risk_pct_range: {min: 0.5, max: 2.0}
+    quantity: {min: 0.5, max: 2.0}
+  anomaly_max_dd_threshold: 0.20
+  anomaly_order_fail_rate_threshold: 0.20
+  anomaly_win_rate_min: 0.30
+  anomaly_profit_factor_min: 1.0

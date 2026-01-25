@@ -1,0 +1,9 @@
+{
+  "enabled_strategies": ["RangeMeanReversionStrategy"],
+  "param_overrides": {
+    "RangeMeanReversionStrategy": {"quantity": 0.001, "symbols": ["BTCUSDT"]}
+  },
+  "max_positions": 1,
+  "risk_mode": "normal",
+  "strategy_risk_pct": {"RangeMeanReversionStrategy": 0.005}
+}

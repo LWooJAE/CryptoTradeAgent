@@ -1,0 +1,9 @@
+{
+  "enabled_strategies": ["TrendPullbackStrategy"],
+  "param_overrides": {
+    "TrendPullbackStrategy": {"quantity": 0.001, "symbols": ["BTCUSDT"]}
+  },
+  "max_positions": 1,
+  "risk_mode": "normal",
+  "strategy_risk_pct": {"TrendPullbackStrategy": 0.01}
+}

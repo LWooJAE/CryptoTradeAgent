@@ -1,0 +1,38 @@
+{
+  "enabled_strategies": [
+    "AggressiveVolBreakoutStrategy",
+    "MomentumBurstStrategy",
+    "TrendPullbackStrategy"
+  ],
+  "param_overrides": {
+    "AggressiveVolBreakoutStrategy": {
+      "quantity": 0.001,
+      "symbols": "UNIVERSE"
+    },
+    "MomentumBurstStrategy": {
+      "quantity": 0.001,
+      "symbols": "UNIVERSE"
+    },
+    "TrendPullbackStrategy": {
+      "quantity": 0.001,
+      "symbols": "UNIVERSE"
+    }
+  },
+  "max_positions": 3,
+  "risk_mode": "aggressive",
+  "strategy_weights": {
+    "AggressiveVolBreakoutStrategy": 0.6,
+    "MomentumBurstStrategy": 0.25,
+    "TrendPullbackStrategy": 0.15
+  },
+  "strategy_risk_pct": {
+    "TrendPullbackStrategy": 0.01,
+    "AggressiveVolBreakoutStrategy": 0.02,
+    "MomentumBurstStrategy": 0.015,
+    "RangeMeanReversionStrategy": 0.005,
+    "VolBreakoutStrategy": 0.02,
+    "MomentumContinuationStrategy": 0.01,
+    "TrendReversalStrategy": 0.002,
+    "RotationUniverseStrategy": 0.008
+  }
+}

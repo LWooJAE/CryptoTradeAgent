@@ -1,0 +1,14 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "order_type": "SELL",
+    "quantity": 10.0,
+    "price": 103.0,
+    "reason": "TrendPullbackStrategy: Profit target hit for BTCUSDT.",
+    "meta": {
+      "exit_price": 103.0,
+      "position_type": "LONG",
+      "strategy_name": "TrendPullbackStrategy"
+    }
+  }
+]

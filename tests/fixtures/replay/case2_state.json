@@ -1,0 +1,10 @@
+{
+  "current_time": "replay",
+  "open_positions": [],
+  "open_positions_count": 0,
+  "current_total_pnl": 0.0,
+  "equity": 50000.0,
+  "max_position_percentage": 0.1,
+  "current_prices": {"BTCUSDT": 100.0},
+  "indicators": {"BTCUSDT": {"sma_20": 98.0}}
+}

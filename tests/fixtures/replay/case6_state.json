@@ -1,0 +1,19 @@
+{
+  "current_time": "replay",
+  "open_positions": [
+    {
+      "symbol": "BTCUSDT",
+      "quantity": 10.0,
+      "avg_entry_price": 100.0,
+      "position_type": "LONG",
+      "target_price": 103.0,
+      "stop_loss_price": 98.0
+    }
+  ],
+  "open_positions_count": 1,
+  "current_total_pnl": 0.0,
+  "equity": 50000.0,
+  "max_position_percentage": 0.1,
+  "current_prices": {"BTCUSDT": 103.0},
+  "indicators": {"BTCUSDT": {"sma_20": 102.0}}
+}

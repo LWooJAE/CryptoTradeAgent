@@ -1,0 +1,20 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "order_type": "BUY",
+    "quantity": 50.0,
+    "price": 100.0,
+    "reason": "MomentumContinuationStrategy: Detected bullish MACD crossover and positive momentum.",
+    "meta": {
+      "target_price": 102.49999999999999,
+      "stop_loss_price": 99.0,
+      "entry_indicators": {
+        "macd": 1.0,
+        "macd_signal": 0.5,
+        "macd_hist": 0.5
+      },
+      "strategy_name": "MomentumContinuationStrategy",
+      "confidence": 0.55
+    }
+  }
+]

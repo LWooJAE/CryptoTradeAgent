@@ -1,0 +1,9 @@
+{
+  "enabled_strategies": ["TrendReversalStrategy"],
+  "param_overrides": {
+    "TrendReversalStrategy": {"quantity": 0.0005, "symbols": ["BTCUSDT"]}
+  },
+  "max_positions": 1,
+  "risk_mode": "normal",
+  "strategy_risk_pct": {"TrendReversalStrategy": 0.002}
+}
